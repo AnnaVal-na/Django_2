@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyi
+*.pyde
+
+# Django
+db.sqlite3
+*.sqlite3
+*.local.py
+*.sqlite
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# PyCharm
+.idea/
+*.iml
+*.ipynb_checkpoints
+
+# Generated files
+staticfiles/
+media/
+
+# Other
+.DS_Store
+Thumbs.db
