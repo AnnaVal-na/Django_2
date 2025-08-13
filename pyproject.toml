@@ -9,7 +9,7 @@ license = "MIT"
 python = "^3.10"
 django = "^4.2"
 python-dotenv = "^1.0"
-pillow = "^9.5"  # Установка Pillow
+
 
 [tool.poetry.group.dev.dependencies]
 # Для разработки (опционально)
@@ -18,3 +18,7 @@ flake8 = "^6.0"
 [build-system]
 requires = ["poetry-core"]
 build-backend = "poetry.core.masonry.api"
+
+
+[tool.poetry.dependencies]
+pillow = "^9.4.0"
