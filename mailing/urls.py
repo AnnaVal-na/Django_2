@@ -1,5 +1,7 @@
 from django.urls import path
+from . import views
 
 urlpatterns = [
-    # Пока пусто — добавлю CRUD позже
+    path('statistics/', views.StatisticsView.as_view(), name='statistics'),
+    path('mailing/', include('mailing.urls')),
 ]

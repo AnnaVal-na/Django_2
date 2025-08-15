@@ -81,3 +81,11 @@ AUTH_USER_MODEL = 'users.User'
 
 # Email (заглушка для тестов)
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+
+# Кеширование
+CACHES = {
+    'default': {
+        'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
+        'LOCATION': 'coursework-cache',
+    }
+}

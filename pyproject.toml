@@ -3,17 +3,23 @@ name = "coursework-on-django"
 version = "0.1.0"
 description = "Сервис управления рассылками"
 authors = ["Твоё Имя <твой.email@example.com>"]
-license = "MIT"
+readme = "README.md"
+packages = [  # Добавьте эту секцию
+    { include = "coursework_on_django" },  # Имя вашего основного пакета
+    { include = "mailing" },  # Если есть приложение mailing
+    { include = "users" }     # Если есть приложение users
+]
 
 [tool.poetry.dependencies]
-python = "^3.10"
-django = "^4.2"
-python-dotenv = "^1.0"
-pillow = "11.3.0"
+python = "^3.13"
+django = "^5.2.3"
+psycopg2-binary = "^2.9.10"
+python-dotenv = "^1.1.1"
+pillow = "^10.3.0"
 
 [tool.poetry.group.dev.dependencies]
-# Для разработки (опционально)
 flake8 = "^6.0"
+ipython = "^8.12.0"
 
 [build-system]
 requires = ["poetry-core"]
