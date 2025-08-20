@@ -1,10 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-
-</body>
-</html>
+{% if user.is_authenticated %}
+    {% if user.groups.filter(name='Менеджеры').exists %}
+        <a href="{% url 'mailing_create' %}" class="btn btn-primary">Создать рассылку</a>
+    {% else %}
+        <a href="{% url 'mailing_create' %}" class="btn btn-primary">Создать рассылку</a>
+    {% endif %}
+{% endif %}

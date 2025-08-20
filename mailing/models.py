@@ -12,7 +12,6 @@ class Client(models.Model):
         verbose_name = 'Получатель'
         verbose_name_plural = 'Получатели'
 
-
     def __str__(self):
         return f"{self.full_name} ({self.email})"
 
@@ -25,7 +24,6 @@ class Message(models.Model):
     class Meta:
         verbose_name = 'Сообщение'
         verbose_name_plural = 'Сообщения'
-
 
     def __str__(self):
         return self.subject
@@ -53,7 +51,6 @@ class Mailing(models.Model):
             ('can_disable_mailings', 'Может отключать рассылки'),
         ]
 
-
     def __str__(self):
         return f"Рассылка {self.id} — {self.status}"
 
@@ -73,7 +70,5 @@ class Attempt(models.Model):
         verbose_name = 'Попытка рассылки'
         verbose_name_plural = 'Попытки рассылок'
 
-
     def __str__(self):
         return f"Попытка {self.id} — {self.status}"
-    
